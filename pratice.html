@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ID vs Class Selector</title>
+  <style>
+    /* ID selector (unique) */
+    #main-title {
+      color: darkred;
+      text-align: center;
+      font-size: 30px;
+    }
+
+    /* Class selector (reusable) */
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    .note {
+      color: blue;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ID selector applies only to this one element -->
+  <h1 id="main-title">This is styled with an ID selector</h1>
+
+  <!-- Class selector can be used on multiple elements -->
+  <p class="highlight">This is a highlighted paragraph.</p>
+  <p class="note">This is a note paragraph in blue italics.</p>
+  <p class="highlight note">This paragraph uses two classes at once.</p>
+
+</body>
+</html>

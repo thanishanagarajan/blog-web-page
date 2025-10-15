@@ -1,0 +1,13 @@
+.r{
+    color: aqua;
+    font-weight: bold;
+    line-height: 1.cap;
+}
+#b{
+   background-color: black;
+   border: 2px  solid white;
+   padding: 10px;
+   padding-top: 6px;
+   margin: 10px;
+   color: blueviolet;
+}
